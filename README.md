@@ -11,6 +11,12 @@ Repo ini berisi skill yang dipelajari Sitiku (agent pribadi Quetta) dari referen
 | `skills/riset_crypto_mendalam` | Riset project crypto dari sumber primer: tokenomics, onchain, tim, audit, red flags, lensa kekuasaan Capital as Power |
 | `skills/belajar_dari_sumber` | Menyerap koleksi sumber (bookmark, artikel tersimpan): buka semua item langsung, lacak cakupan, laporkan pelajaran bukan inventaris |
 | `skills/animate_ui` | Skill Animate UI (pihak ketiga, diaudit sebelum diinstall — lihat NOTICE.md di foldernya) |
+| `skills/strategi_trading_memecoin` | Entry sabar di retest, sizing dari likuiditas, ladder take-profit, paper trading; wallet khusus, tanpa private key |
+| `skills/audit_skill_asing` | Audit skill/plugin/repo asing sebelum install: skrip, jaringan, permintaan key, instruksi tersembunyi |
+| `skills/produksi_video_ai` | Storyline dan storyboard disetujui sebelum kredit dibakar, kontinuitas frame, pilihan jalur generator |
+| `skills/validasi_bisnis_konten` | Validasi kas sebelum skala, yield bersih vs pembanding aman, saring klaim penghasilan konten/tools |
+
+Status penyerapan semua link/bookmark (yang jadi skill, pelajarannya ditanam, antre audit, ditolak) dicatat di [INVENTARIS-SKILL.md](INVENTARIS-SKILL.md).
 
 ## Prinsip yang dipakai di semua skill
 
