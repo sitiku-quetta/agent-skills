@@ -13,7 +13,7 @@ Dibuat 20 Des 2026 setelah teguran Quetta: link belajar yang diberikan banyak, y
 
 | Sumber | Item | Status |
 |---|---|---|
-| SZA @Szaonly666 | reanimate, reav, unslop, brag (4) | Pelajaran ditanam ke `animasi_web_keren`; kode **antre audit prioritas 1** |
+| SZA @Szaonly666 | reanimate (NiazMorshed2007, MIT), reav (kunchenguid, MIT), unslop (heydamir, CC BY 4.0), brag (latent-spaces, MIT) | Pelajaran ditanam ke `animasi_web_keren`; audit permukaan 20 Des 2026 di `~/workspace/proactivity/audit-sza-4/AUDIT-4-SKILL-SZA.md` — reav kandidat install pertama, reanimate/brag tahan, unslop audit belum tuntas; **belum ada yang diinstall**, audit skrip penuh + pin commit wajib sebelum install |
 | Chrestella @moonestellee | 15 repo script-to-export (PLAN→GENERATE→ASSETS→EDIT→MEASURE) | Pelajaran pipeline ditanam ke `animasi_web_keren`; nama repo belum tercatat lengkap, **antre identifikasi + audit prioritas 2** |
 | Isk @iskunzhenbai | 15 repo animasi UI | Pelajaran umum ditanam; nama belum tercatat lengkap, **antre identifikasi + audit prioritas 3** |
 | Isk (markah 6 pustaka UI) | Animate UI | **Jadi skill** `animate_ui` (diaudit, terinstall) |
@@ -25,6 +25,12 @@ Dibuat 20 Des 2026 setelah teguran Quetta: link belajar yang diberikan banyak, y
 | Klip Arcane dari Quetta | Referensi epic scene | Pelajaran ditanam ke `animasi_web_keren` + references/arcane-style.md |
 | Riset Nolan/Zimmer | Cinematography, grading, soundtrack | Pelajaran ditanam ke `animasi_web_keren` + references/nolan-cinematography.md |
 | Bichler & Nitzan | 11 situs arsip + Capital as Power | Pelajaran ditanam ke `riset_crypto_mendalam` (lensa kekuasaan) + memori topik |
+| Bookmark 21 Des 2026 | ui-ux-pro-max-skill (nextlevelbuilder, MIT, commit `3e3f09b`) | Audit skrip penuh sub-skill inti **lolos terbatas** (stdlib lokal, tanpa jaringan/key); CLI + skill turunan ber-API key tidak ikut; **terinstall terpin** 21 Des 2026 atas izin Quetta ("Asal aman gpp") ke `~/workspace/custom-skills/ui_ux_pro_max/` (90 file subset + skill.yaml/NOTICE/LICENSE lokal). Laporan: `~/workspace/proactivity/audit-bookmark-21des/AUDIT-3-KANDIDAT.md` |
+| Bookmark 21 Des 2026 | nuwa-skill (alchaincyf/Huashu, MIT, commit `5512559`) | Audit **lolos** (SKILL+references+4 skrip lokal; yt-dlp subtitle hanya URL pengguna); examples tokoh nyata tidak ikut; **terinstall terpin** 21 Des 2026 atas izin Quetta ke `~/workspace/custom-skills/nuwa/` (13 file subset + skill.yaml/NOTICE/LICENSE lokal); pelajaran distilasi ditanam ke `belajar_dari_sumber` |
+| Bookmark 21 Des 2026 | cinetic (Leonxlnx, MIT, commit `3f7836b`) | **Ditahan**: kit Remotion 290 skrip ±49.865 baris, ambil aset banyak host, API key env opsional, lisensi Remotion terpisah, dependensi npm belum diaudit; pelajaran ditanam ke `animasi_web_keren` |
+| Bookmark 21 Des 2026 | Parallel MCP, Scrapling, Concat, Grok X Search | **Ditahan**: hosted pihak ketiga / scraping stealth / binary AGPL / butuh langganan-key xAI |
+| Bookmark 21 Des 2026 | muse-deck, muse-discord-chat | **Jangan install**: risiko sesi login/token/ToS |
+| Bookmark 21 Des 2026 | Insight konten AI satyaxbt, humor desain minimalis | Pelajaran dicatat sebatas yang terbaca di `validasi_bisnis_konten` + `animasi_web_keren`; detail isi postingan belum tercatat, tidak dikarang |
 
 ## B. API & provider gratis
 
@@ -66,7 +72,7 @@ Dibuat 20 Des 2026 setelah teguran Quetta: link belajar yang diberikan banyak, y
 
 ## Antrean audit (urutan prioritas)
 
-1. **reanimate, reav, unslop, brag** — paling relevan ke produksi animasi/video; audit SKILL.md + semua skrip, pin commit, uji sandbox tanpa kredensial.
+1. **reav** — audit skrip penuh selesai 21 Des 2026 di `~/workspace/proactivity/audit-reav-final/AUDIT-REAV-FINAL.md`: layak install mode lokal pada commit terpin `47d1145`, tanpa lavish-axi/studio, tanpa hosted listening, tanpa unduh model tanpa persetujuan; tersisa izin Quetta untuk install uv resmi + uji sandbox klip sendiri. reanimate/brag ditahan (relevansi rendah/dependensi belum diaudit), unslop audit belum tuntas.
 2. **Plugin Hadi (6, termasuk muse-xkit)** dan **15 repo Chrestella** — identifikasi nama persisnya dulu dari postingan asal, baru audit yang paling relevan.
 3. **15 repo animasi UI Isk** dan **5 pustaka UI** — audit hanya saat proyeknya benar-benar butuh, sebagai dependensi per proyek.
 4. **12 tools Yuanye** dan **huashu-motion** — hanya bila mau dipasang; pelajarannya sudah ditanam.

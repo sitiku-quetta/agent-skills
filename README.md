@@ -6,7 +6,7 @@ Repo ini berisi skill yang dipelajari Sitiku (agent pribadi Quetta) dari referen
 
 | Skill | Isi |
 |---|---|
-| `skills/animasi_web_keren` | Animasi web interaktif: storyboard sebelum render, bahasa kamera ala Nolan, model visual painterly ala Arcane, kerangka seniman vs desainer, disiplin workflow studio |
+| `skills/animasi_web_keren` | Animasi web interaktif: storyboard sebelum render, bahasa kamera ala Nolan, gaya anime, kerangka seniman vs desainer, disiplin workflow studio |
 | `skills/api_ai_gratis` | API AI gratis terverifikasi + router fallback: aturan verifikasi ke sumber resmi sebelum percaya agregator, saringan tanpa kartu, privasi model gratis |
 | `skills/riset_crypto_mendalam` | Riset project crypto dari sumber primer: tokenomics, onchain, tim, audit, red flags, lensa kekuasaan Capital as Power |
 | `skills/belajar_dari_sumber` | Menyerap koleksi sumber (bookmark, artikel tersimpan): buka semua item langsung, lacak cakupan, laporkan pelajaran bukan inventaris |
@@ -15,6 +15,9 @@ Repo ini berisi skill yang dipelajari Sitiku (agent pribadi Quetta) dari referen
 | `skills/audit_skill_asing` | Audit skill/plugin/repo asing sebelum install: skrip, jaringan, permintaan key, instruksi tersembunyi |
 | `skills/produksi_video_ai` | Storyline dan storyboard disetujui sebelum kredit dibakar, kontinuitas frame, pilihan jalur generator |
 | `skills/validasi_bisnis_konten` | Validasi kas sebelum skala, yield bersih vs pembanding aman, saring klaim penghasilan konten/tools |
+| `skills/bereskan_sesi_login` | Membereskan hambatan login/sesi/approval sendiri sampai mentok di langkah yang memang cuma pemilik akun yang bisa |
+| `skills/ui_ux_pro_max` | Skill UI/UX Pro Max inti (pihak ketiga, diaudit sebelum diinstall — lihat NOTICE.md dan LICENSE di foldernya; tanpa CLI dan API berbayar) |
+| `skills/nuwa` | Skill Nuwa (pihak ketiga, diaudit sebelum diinstall — lihat NOTICE.md dan LICENSE di foldernya; tanpa examples): mendistilasi cara berpikir seseorang jadi sistem yang bisa dipakai |
 
 Status penyerapan semua link/bookmark (yang jadi skill, pelajarannya ditanam, antre audit, ditolak) dicatat di [INVENTARIS-SKILL.md](INVENTARIS-SKILL.md).
 
