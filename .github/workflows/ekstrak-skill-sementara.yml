@@ -1,0 +1,35 @@
+name: Ekstrak skill sementara
+on:
+  push:
+    paths:
+      - '.github/workflows/ekstrak-skill-sementara.yml'
+permissions:
+  contents: write
+jobs:
+  ekstrak:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ekstrak tiga folder skill dan hapus zip
+        run: |
+          set -e
+          unzip -l skills-baru.zip
+          rm -rf /tmp/ekstrak-skill
+          mkdir -p /tmp/ekstrak-skill
+          unzip -o skills-baru.zip -d /tmp/ekstrak-skill
+          if [ -d /tmp/ekstrak-skill/skills ]; then
+            cp -a /tmp/ekstrak-skill/skills/. skills/
+          else
+            for d in ui_ux_pro_max nuwa bereskan_sesi_login; do
+              cp -a "/tmp/ekstrak-skill/$d" "skills/$d"
+            done
+          fi
+          test -d skills/ui_ux_pro_max
+          test -d skills/nuwa
+          test -d skills/bereskan_sesi_login
+          rm skills-baru.zip
+          git config user.name "sitiku-quetta"
+          git config user.email "sitiku-quetta@users.noreply.github.com"
+          git add -A -- skills skills-baru.zip
+          git commit -m "update 12 skill"
+          git push
