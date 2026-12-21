@@ -1,0 +1,5 @@
+name: "nuwa"
+title: "Nuwa"
+description: "Distill a person's thinking system from public sources into a perspective skill (cognitive operating system, not quotes); audited SKILL.md + references + scripts only, examples excluded, from Quetta bookmark 21 Des 2026. Upstream text is in Mandarin; adapt when using."
+category: "Work and knowledge"
+include_in_prompt: true

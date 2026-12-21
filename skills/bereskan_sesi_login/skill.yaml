@@ -1,0 +1,11 @@
+name: "bereskan_sesi_login"
+title: "Bereskan Sesi dan Login Sendiri"
+description: "Finish website, browser, and CLI tasks that hit login, session, or approval obstacles by proving the session in the browser or tool that will do the work, exhausting your own clicks first, and escalating only the step only the user can take."
+category: "Work and knowledge"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  history:
+    - date: "2026-12-21"
+      change: "Created after the same obstacle pattern recurred across three services in one day. A login card that was not connected led to asking the user to click through signup themselves, an IP check was handed back to the user to run, a CLI authorization succeeded but the session was never stored and an unattended retry then timed out waiting for an approval click, and work on a service the user had already registered for was started in the wrong browser with a fresh login card. The user corrected each one. Added session identification before starting, proving a stored session with a harmless read, no unattended retry of a step that needs the user, checking account state before repeating a step after a disconnect, and escalating only the exact user-only step."
