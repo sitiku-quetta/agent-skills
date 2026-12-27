@@ -1,0 +1,31 @@
+name: ekstrak-skill-27des
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  ekstrak:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ekstrak skill baru dan bersihkan
+        run: |
+          set -e
+          unzip -o skill-baru-27des.zip
+          rm -rf skills/animasi_web_keren skills/produksi_video_ai __MACOSX
+          find . -name .DS_Store -delete
+          rm -f skill-baru-27des.zip .github/workflows/ekstrak-skill-27des.yml
+          test -f skills/belajar_aktif/SKILL.md
+          test -f skills/belajar_aktif/skill.yaml
+          test -f skills/tulis_tanpa_rasa_ai/SKILL.md
+          test -f skills/tulis_tanpa_rasa_ai/skill.yaml
+          test -f skills/animasi/SKILL.md
+          test -f skills/animasi/skill.yaml
+          ls -1 skills
+          [ "$(ls -1 skills | wc -l)" -eq 13 ]
+          git config user.name "sitiku-quetta"
+          git config user.email "sitiku-quetta@users.noreply.github.com"
+          git add -A
+          git status --short
+          git commit -m "Skill baru 27 Des 2026: belajar_aktif, tulis_tanpa_rasa_ai, animasi; hapus animasi_web_keren dan produksi_video_ai"
+          git push
