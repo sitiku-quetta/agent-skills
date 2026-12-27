@@ -1,0 +1,5 @@
+name: "tulis_tanpa_rasa_ai"
+title: "Tulis Tanpa Rasa AI"
+description: "Detect and rewrite AI sounding Indonesian writing with minimal edits, preserved facts and structure, findings reported before long rewrites, and Quetta voice rules kept intact."
+category: "Work and knowledge"
+include_in_prompt: true

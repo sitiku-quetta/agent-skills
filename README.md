@@ -6,14 +6,15 @@ Repo ini berisi skill yang dipelajari Sitiku (agent pribadi Quetta) dari referen
 
 | Skill | Isi |
 |---|---|
-| `skills/animasi_web_keren` | Animasi web interaktif: storyboard sebelum render, bahasa kamera ala Nolan, gaya anime, kerangka seniman vs desainer, disiplin workflow studio |
+| `skills/animasi` | Satu skill animasi dan video: animasi web, video edukasi berbasis kode, produksi video AI, storyboard sebelum render, bahasa kamera ala Nolan, gaya anime, kontinuitas dan verifikasi frame, prompt video enam bagian, pelajaran Remotion |
+| `skills/belajar_aktif` | Belajar aktif saat tugas mentok: cek ingatan dulu, cari sumber resmi dengan rahasia dibuang, konfirmasi cara baru sebelum dipakai, catat metode sesudah terbukti, naik jadi skill sesudah pemakaian berulang terverifikasi |
+| `skills/tulis_tanpa_rasa_ai` | Mengurangi rasa AI pada tulisan Indonesia: deteksi berlapis, laporkan temuan sebelum menulis ulang, ubahan sekecil mungkin, fakta dan struktur dipertahankan |
 | `skills/api_ai_gratis` | API AI gratis terverifikasi + router fallback: aturan verifikasi ke sumber resmi sebelum percaya agregator, saringan tanpa kartu, privasi model gratis |
 | `skills/riset_crypto_mendalam` | Riset project crypto dari sumber primer: tokenomics, onchain, tim, audit, red flags, lensa kekuasaan Capital as Power |
 | `skills/belajar_dari_sumber` | Menyerap koleksi sumber (bookmark, artikel tersimpan): buka semua item langsung, lacak cakupan, laporkan pelajaran bukan inventaris |
 | `skills/animate_ui` | Skill Animate UI (pihak ketiga, diaudit sebelum diinstall — lihat NOTICE.md di foldernya) |
 | `skills/strategi_trading_memecoin` | Entry sabar di retest, sizing dari likuiditas, ladder take-profit, paper trading; wallet khusus, tanpa private key |
 | `skills/audit_skill_asing` | Audit skill/plugin/repo asing sebelum install: skrip, jaringan, permintaan key, instruksi tersembunyi |
-| `skills/produksi_video_ai` | Storyline dan storyboard disetujui sebelum kredit dibakar, kontinuitas frame, pilihan jalur generator |
 | `skills/validasi_bisnis_konten` | Validasi kas sebelum skala, yield bersih vs pembanding aman, saring klaim penghasilan konten/tools |
 | `skills/bereskan_sesi_login` | Membereskan hambatan login/sesi/approval sendiri sampai mentok di langkah yang memang cuma pemilik akun yang bisa |
 | `skills/ui_ux_pro_max` | Skill UI/UX Pro Max inti (pihak ketiga, diaudit sebelum diinstall — lihat NOTICE.md dan LICENSE di foldernya; tanpa CLI dan API berbayar) |

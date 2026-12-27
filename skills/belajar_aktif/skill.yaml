@@ -1,0 +1,5 @@
+name: "belajar_aktif"
+title: "Belajar Aktif Saat Mentok"
+description: "When a task is stuck or results miss, check memory first, search official sources with secrets removed, confirm new methods before use, record only what the user accepted, and promote a method to a skill after repeated verified use."
+category: "Learning and customization"
+include_in_prompt: true
