@@ -1,0 +1,38 @@
+name: ekstrak-skill
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/ekstrak.yml'
+permissions:
+  contents: write
+jobs:
+  ekstrak:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ekstrak paket skill gabungan dan commit
+        run: |
+          set -e
+          mkdir -p /tmp/pkg
+          unzip -o skill-gabungan-29des.zip -d /tmp/pkg
+          rm -rf /tmp/pkg/__MACOSX
+          find /tmp/pkg -name .DS_Store -delete
+          ls -la /tmp/pkg
+          test -d /tmp/pkg/skills
+          test -f /tmp/pkg/README.md
+          test -f /tmp/pkg/INVENTARIS-SKILL.md
+          rm -rf skills
+          cp -a /tmp/pkg/skills .
+          cp /tmp/pkg/README.md .
+          cp /tmp/pkg/INVENTARIS-SKILL.md .
+          find skills -name .DS_Store -delete
+          rm -rf __MACOSX
+          rm -f skill-gabungan-29des.zip
+          rm -f .github/workflows/ekstrak.yml
+          git config user.name 'sitiku-quetta'
+          git config user.email 'sitiku-quetta@users.noreply.github.com'
+          git add -A
+          git status --short
+          git commit -m 'Unggah skill gabungan terbaru 29 Des 2026'
+          git push
