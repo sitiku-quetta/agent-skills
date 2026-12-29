@@ -1,0 +1,17 @@
+name: "belajar_dari_sumber"
+title: "Belajar dari Sumber yang Diberikan User"
+description: "Absorb a user-supplied source collection such as bookmarks, saved articles, or a post linking many sites by opening every item directly, tracking coverage and gaps, reporting lessons learned, and giving every skill, repo, or tool a written outcome status."
+category: "Learning and customization"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  history:
+    - date: "2026-12-18"
+      change: "Created after repeated corrections in one day where research was claimed complete from snippets and partial reading, and a bookmark report listed what was scrolled instead of what was learned."
+    - date: "2026-12-20"
+      change: "Strengthened for virtualized lists after a bookmark batch reached the oldest item yet skipped segments through large scroll jumps, ordinal numbers shifted as new items were added at the top, and a saved login was promised to work while the user was off before access from the agent's own browser was proven. Added anchor based traversal, gap marking and re-sweeping, unknown-total reporting, and proving access in the working browser before promising offline continuation."
+    - date: "2026-12-21"
+      change: "Kept the written status rule added after the user found many supplied skill links had become only five skills, and clarified that an unfinished audit stops neither the inventory nor planting lessons from other items. Reformatted that section to the skill standard."
+    - date: "2026-12-28"
+      change: "Added repo audit verdict rules after ten harness repos from one post were reported with two licenses called not yet clean, the user asked why, and a deeper audit then corrected both licenses as actually clear while the real problem was risk surface, with one tool conditionally safe in an isolated VM but held on the user main device. Added reading the LICENSE file and per component licenses directly, separating an unread file from an unclear license, separating license clarity from network, file, shell, telemetry, log, and key risk, giving verdicts per environment with exact conditions, keeping install permission scoped to items that pass and to the machine named, and reporting installed, installed but untested, and deferred states honestly with postinstall holds explained in plain words."

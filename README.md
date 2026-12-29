@@ -18,6 +18,8 @@ Repo ini berisi skill yang dipelajari Sitiku (agent pribadi Quetta) dari referen
 | `skills/validasi_bisnis_konten` | Validasi kas sebelum skala, yield bersih vs pembanding aman, saring klaim penghasilan konten/tools |
 | `skills/bereskan_sesi_login` | Membereskan hambatan login/sesi/approval sendiri sampai mentok di langkah yang memang cuma pemilik akun yang bisa |
 | `skills/ui_ux_pro_max` | Skill UI/UX Pro Max inti (pihak ketiga, diaudit sebelum diinstall — lihat NOTICE.md dan LICENSE di foldernya; tanpa CLI dan API berbayar) |
+| `skills/cek_skill_sebelum_eksekusi` | Gerbang skill sebelum eksekusi, prinsip desain, tujuan proyek, riset empiris umum |
+| `skills/komunikasi_natural` | Komunikasi natural ke pemilik, ngobrol kayak orang bukan laporan |
 | `skills/nuwa` | Skill Nuwa (pihak ketiga, diaudit sebelum diinstall — lihat NOTICE.md dan LICENSE di foldernya; tanpa examples): mendistilasi cara berpikir seseorang jadi sistem yang bisa dipakai |
 
 Status penyerapan semua link/bookmark (yang jadi skill, pelajarannya ditanam, antre audit, ditolak) dicatat di [INVENTARIS-SKILL.md](INVENTARIS-SKILL.md).

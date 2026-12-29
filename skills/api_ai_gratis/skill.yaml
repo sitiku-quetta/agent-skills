@@ -1,0 +1,5 @@
+name: "api_ai_gratis"
+title: "API AI Gratis"
+description: "Use verified free LLM API providers with fallback routing to save token quota; verify aggregator claims against official provider docs before trusting them."
+category: "Work and knowledge"
+include_in_prompt: true

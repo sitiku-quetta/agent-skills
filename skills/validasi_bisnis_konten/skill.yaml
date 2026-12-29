@@ -1,0 +1,5 @@
+name: "validasi_bisnis_konten"
+title: "Validasi Bisnis & Konten"
+description: "Validate cash before scaling: sell existing skill first, compute net yield against a safe benchmark, and verify content/tool income claims before copying them."
+category: "Work and knowledge"
+include_in_prompt: true

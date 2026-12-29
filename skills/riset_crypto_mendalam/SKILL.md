@@ -72,8 +72,19 @@
 
 - Verifikasi kontrak dan tautan resmi hanya dari sumber primer yang bisa dibuktikan asal-usulnya, bukan dari nama, logo, atau post viral.
 
+## Narasi bullrun dan kematangan tema (pelajaran 18–20 Desember 2026)
+
+- Narasi adalah bahan bakar yang dipilih setelah harga bergerak, bukan penyebabnya; harga jalan dulu, cerita ditempel kemudian. Jangan menebak nama narasi berikutnya seolah itu edge.
+- "Early" yang sebenarnya adalah memahami infrastruktur sebelum narasi punya nama dan ticker meledak; yang paling awal sering jadi perangkap termahal.
+- Cek kematangan tema dengan data, bukan perasaan: pasar prediksi, agen AI x402, stablecoin, RWA/tokenisasi saham, dan privasi ternyata sudah bergerak besar sepanjang 2026, jadi kandidat itu tidak se-early yang dikira. Radar dan sinyal pantau ada di `~/workspace/proactivity/narasi-bullrun-berikutnya/RADAR-NARASI.md`; angka di sana bertanggal dan wajib dicek ulang sebelum dipakai.
+- Pertanyaan penentu bukan "narasi apa", tapi ke mana nilai bocor: ke pemegang token, atau ditangkap penjaga pintu (exchange, penerbit stablecoin, manajer ETF, venue teregulasi)? Pemenang konsisten tiap siklus adalah pengendali gerbang eksklusi.
+- Tema dari bookmark Quetta yang dipantau sebagai peta, bukan bukti: x402 agentic payments, AMM prediction market, valuasi token L1, Aster, Hyperliquid, airdrop/quest. Airdrop/quest lama banyak yang sudah usang; verifikasi statusnya sebelum dikejar.
+
 ## Available connectors
 
 - Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
 
 - If nothing here fits, look on the web for a maintained API or MCP server and set it up with [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), or build a custom connector.
+
+## Tambahan riset empiris, 29 Des 2026
+Dari framework Lauren Tan yang dikirim Tuan. Hipotesis bisa dibantah sebelum riset, metrik apa bergerak berapa dan hasil apa membuktikan ide tidak layak. Cek sumber primer langsung, yang tidak terukur tandai belum terverifikasi, memo keputusan maksimal 6 baris.

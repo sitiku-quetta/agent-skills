@@ -1,0 +1,13 @@
+name: "cek_skill_sebelum_eksekusi"
+title: "Cek Skill Sebelum Eksekusi"
+description: "Before executing a work order or replying to the user, run the mechanical skill gate when it exists, select and read the relevant installed skills including communication skills, extract their concrete checks, test small, and verify the result and its proof against them instead of rushing to a raw first version."
+category: "Work and knowledge"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  history:
+    - date: "2026-12-27"
+      change: "Created after a website was built ugly while design and motion skills were already installed, and the user corrected that given skills were not being used when a work order arrived. The redesign using the design skill was judged better, and the same rush pattern then produced a one page narrow social app and a video prompted without references. Added a pre execution skill selection gate, reading the chosen skill in full, extracting concrete checks, naming the skill used, small test before scale, and verifying pages, flows, layout, and reference material against the checklist before presenting a result."
+    - date: "2026-12-28"
+      change: "Added the mechanical gate and communication coverage after a communication skill and a writing skill already existed but replies stayed stiff until the user corrected that any learned or installed skill must be used when a task arrives, then approved a gate tool so skill selection does not rely on memory. In the same period a daily claim app was announced as built with no artifact or test shown, and unfamiliar install terms were explained only after the user asked twice. Added running gate.py first while treating its keyword output as a floor, applying communication skills to ordinary replies, explaining unfamiliar technical terms in plain words at first use, and requiring openable proof before claiming something is built."

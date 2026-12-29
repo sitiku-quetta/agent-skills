@@ -91,3 +91,34 @@ Dibuat 20 Des 2026 setelah teguran Quetta: link belajar yang diberikan banyak, y
 ## Cara memperbarui file ini
 
 Tiap link/bookmark baru masuk, tambahkan barisnya di sini dengan status awal, lalu ubah statusnya saat pelajarannya ditanam, audit selesai, atau ditolak. Angka ringkasan di atas ikut diperbarui, jujur apa adanya.
+
+## Audit 10 repo harness, 28 Desember 2026
+Sumber twit 0xandoriginal. Laporan lengkap AUDIT-10-REPO-HARNESS.md. Semua pelajarannya ditanam, tidak ada kode asing diinstall atau dijalankan.
+- anomalyco/opencode, MIT, pelajarannya ditanam
+- openai/codex, Apache 2.0, pelajarannya ditanam
+- google-gemini/gemini-cli, Apache 2.0, pelajarannya ditanam, akses gratisnya sudah pindah Antigravity
+- cline/cline, Apache 2.0, pelajarannya ditanam
+- OpenHands/openhands, MIT, pelajarannya ditanam
+- upstash/context7, lisensi belum terverifikasi dari file LICENSE, ditahan, pelajarannya ditanam
+- oraios/serena, lisensi campuran, ditahan, pelajarannya ditanam
+- yamadashy/repomix, MIT, pelajarannya ditanam
+- cyclotruc/gitingest, MIT, pelajarannya ditanam
+- musistudio/claude-code-router, MIT, pelajarannya ditanam
+
+## Install harness 28 Desember 2026
+- Repomix 1.19.0 terinstall terisolasi di harness-tools, uji versi lolos.
+- Claude Code Router terinstall terisolasi, uji help lolos, belum dijalankan, key tidak dimasukkan.
+- Gitingest terinstall di venv harness-tools, uji help lolos.
+- Codex CLI 0.180.0 terinstall terisolasi, uji versi lolos, belum login.
+- OpenCode terinstall tetapi postinstall tidak dijalankan demi keamanan, binary belum bisa jalan, ditunda.
+- Cline 3.0.77 terinstall, binary belum teruji, ditunda uji.
+- Gemini CLI ditunda, akses gratis individu sudah pindah ke Antigravity.
+- OpenHands ditunda, butuh Docker berat.
+- Context7 dan Serena tidak diinstall, lisensi belum bersih.
+
+## Install Context7 dan Serena 28 Desember 2026
+Atas perintah Tuan install semua, di VM saja terisolasi di harness-tools, bukan device Tuan.
+- Context7 MCP 4.9.20 dan ctx7 0.13.9 terinstall terpin --save-exact --ignore-scripts, uji ctx7 --version 0.13.9 dan context7-mcp --help lolos. Konfigurasi manual di harness-tools/config/context7-mcp.json, API key hanya referensi environment CONTEXT7_API_KEY, tidak ada key polos.
+- Serena 2.1.0 terinstall terpin di venv harness-tools, uji serena --version Serena 2.1.0 dan --help lolos. Telemetri mati SERENA_USAGE_REPORTING=false, HOME terisolasi harness-tools/serena-home, dashboard dimatikan di konfigurasi harness-tools/config/serena-mcp.json, tanpa kredensial produksi. Shell dan edit hanya dengan persetujuan per panggilan, read only buat tugas baca.
+- OpenCode 1.19.6 dan Cline 3.0.77 tetap ditunda, binary-nya butuh postinstall yang tidak dijalankan demi keamanan.
+- OpenHands ditunda, butuh Docker berat. Gemini CLI ditunda, akses gratis individu sudah pindah ke Antigravity.

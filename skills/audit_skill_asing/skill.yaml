@@ -1,0 +1,5 @@
+name: "audit_skill_asing"
+title: "Audit Skill Asing"
+description: "Audit foreign skills, plugins, MCPs and repos before installing: read scripts, network and file access, API key requests and hidden instructions; absorb lessons without running unaudited code."
+category: "Work and knowledge"
+include_in_prompt: true

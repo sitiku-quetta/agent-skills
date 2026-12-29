@@ -1,0 +1,5 @@
+name: "animate_ui"
+title: "Animate UI"
+description: "Animate React and Vue components with Animate UI motion primitives, springs, tokens and recipes; audited from imskyleen/animate-ui bookmark Quetta 20 Des 2026."
+category: "Work and knowledge"
+include_in_prompt: true
